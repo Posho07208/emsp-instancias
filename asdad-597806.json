@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "gh-posho07208-asdad-597806",
+  "name": "asdad",
+  "version": "1.0.1",
+  "author": "Posho07208",
+  "description": "Instancia compartida con EMSP",
+  "minecraft": "1.19.4",
+  "loader": {
+    "type": "forge",
+    "version": "1.19.4-45.4.5"
+  },
+  "update_url": "https://raw.githubusercontent.com/Posho07208/emsp-instancias/main/asdad-597806.json",
+  "server": null,
+  "files": []
+}
