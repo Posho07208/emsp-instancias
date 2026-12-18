@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-posho07208-asdad-597806",
   "name": "asdad",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Posho07208",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.19.4",
@@ -12,5 +12,19 @@
   },
   "update_url": "https://raw.githubusercontent.com/Posho07208/emsp-instancias/main/asdad-597806.json",
   "server": null,
-  "files": []
+  "files": [
+    {
+      "path": "mods/XaerosWorldMap_1.39.12_Forge_1.19.4.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/o2x00FuF/XaerosWorldMap_1.39.12_Forge_1.19.4.jar",
+      "sha512": "afbb4a46a311fb386167af3aa2740cdfb6c270973d96b3db222960e96f24921361d3ad3326c8d4f47cdc632d759cbd4864d655c7010cb19ff18441c250e39727",
+      "sha1": "bfce512a8b81faf4eb8c576d337007387bb49ceb",
+      "size": 959884,
+      "source": {
+        "type": "modrinth",
+        "project_id": "NcUtCpym",
+        "version_id": "o2x00FuF"
+      },
+      "side": "both"
+    }
+  ]
 }

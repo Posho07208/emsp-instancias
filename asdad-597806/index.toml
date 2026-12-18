@@ -1,1 +1,6 @@
 hash-format = "sha256"
+
+[[files]]
+file = "mods/XaerosWorldMap_1.39.12_Forge_1.19.4.jar.pw.toml"
+hash = "6e19addc11c3d65ff1fc92953c253ae6bc3ee6c826f5b918134260415318c689"
+metafile = true
